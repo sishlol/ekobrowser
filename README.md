@@ -8,12 +8,12 @@
 
   A lightweight, open-source browser for Windows.
 
-  [![Windows](https://img.shields.io/badge/platform-Windows-555555?style=flat-square)](https://github.com/sishlol/eko)
+  [![Windows](https://img.shields.io/badge/platform-Windows-555555?style=flat-square)](https://github.com/sishlol/ekobrowser)
   [![Rust](https://img.shields.io/badge/built%20with-Rust-orange?style=flat-square&logo=rust)](https://www.rust-lang.org/)
   [![WebView2](https://img.shields.io/badge/engine-WebView2-0078D4?style=flat-square)](https://developer.microsoft.com/en-us/microsoft-edge/webview2/)
   [![GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](LICENSE)
 
-  [Repository](https://github.com/sishlol/eko) · [Issues](https://github.com/sishlol/eko/issues)
+  [Repository](https://github.com/sishlol/ekobrowser) · [Issues](https://github.com/sishlol/ekobrowser/issues)
 
 </div>
 
@@ -90,8 +90,8 @@ EkoBrowser is developed with a focus on modularity, maintainability, and a light
 ### Build
 
 ```bash
-git clone https://github.com/sishlol/eko.git
-cd eko
+git clone https://github.com/sishlol/ekobrowser.git
+cd ekobrowser
 cargo build --release
 ```
 
@@ -139,6 +139,6 @@ See the [LICENSE](LICENSE) file for details.
 
 *Welcome to the lighter web.*
 
-[GitHub](https://github.com/sishlol/eko)
+[GitHub](https://github.com/sishlol/ekobrowser)
 
 </div>
