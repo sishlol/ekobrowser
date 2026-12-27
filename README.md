@@ -8,7 +8,6 @@
 
   A lightweight, open-source browser for Windows.
 
-  [![Windows](https://img.shields.io/badge/platform-Windows-555555?style=flat-square)](https://github.com/sishlol/ekobrowser)
   [![Rust](https://img.shields.io/badge/built%20with-Rust-orange?style=flat-square&logo=rust)](https://www.rust-lang.org/)
   [![WebView2](https://img.shields.io/badge/engine-WebView2-0078D4?style=flat-square)](https://developer.microsoft.com/en-us/microsoft-edge/webview2/)
   [![GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](LICENSE)
