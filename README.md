@@ -1,52 +1,56 @@
 <div align="center">
-  <img src="assets/pipit.png" width="112" alt="Pipit logo">
 
-  # Pipit
+  <img src="assets/ekobrowser.png" width="112" alt="EkoBrowser logo">
 
-  **The web, without the weight.**
+  # EkoBrowser
+
+  **Welcome to the lighter web.**
 
   A lightweight, open-source browser for Windows.
 
-  [![Windows](https://img.shields.io/badge/platform-Windows-555555?style=flat-square)](https://github.com/sishlol/pipit)
+  [![Windows](https://img.shields.io/badge/platform-Windows-555555?style=flat-square)](https://github.com/sishlol/eko)
   [![Rust](https://img.shields.io/badge/built%20with-Rust-orange?style=flat-square&logo=rust)](https://www.rust-lang.org/)
   [![WebView2](https://img.shields.io/badge/engine-WebView2-0078D4?style=flat-square)](https://developer.microsoft.com/en-us/microsoft-edge/webview2/)
   [![GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue?style=flat-square)](LICENSE)
 
-  [Repository](https://github.com/sishlol/pipit) · [Issues](https://github.com/sishlol/pipit/issues)
+  [Repository](https://github.com/sishlol/eko) · [Issues](https://github.com/sishlol/eko/issues)
+
 </div>
 
 ---
 
 ## Overview
 
-Pipit is an independent Windows browser built around simplicity, performance, and thoughtful design.
+EkoBrowser is an independent Windows browser built around simplicity, performance, and thoughtful design.
 
-Powered by Rust and Microsoft Edge WebView2, Pipit aims to provide a modern browsing experience without unnecessary complexity.
+Powered by Rust and Microsoft Edge WebView2, EkoBrowser aims to provide a modern browsing experience without unnecessary complexity.
 
-A carefully designed interface, a unified command bar, and practical browsing tools keep the focus where it belongs: on the web.
+A carefully designed interface and practical browsing tools keep the experience centred on what matters: the web.
 
 ## Features
 
 ### Browsing
-
-- **Unified Command Bar** — Navigate, search, switch tabs, and execute browser commands from one place.
 - **Tab Management** — Create, close, and switch between tabs.
+- **Navigation** — Browse websites with familiar browser controls.
 - **Session Restoration** — Pick up where you left off.
 - **Keyboard Navigation** — Access common browser actions through familiar shortcuts.
 
 ### Organisation
-
 - **Favourites** — Keep frequently visited websites close at hand.
 - **Library** — A central place for bookmarks, history, and Read Later.
 - **Recent Pages** — Quickly return to recently visited websites.
 - **Read Later** — Save pages to revisit.
 
 ### Experience
-
 - **Minimal Interface** — A clean browsing environment that gives websites room to breathe.
 - **Light and Dark Themes** — Choose your preferred appearance or follow the system.
-- **Pipit Identity** — Original branding and a consistent visual language.
-- **Windows Integration** — Native window interactions and desktop-focused behaviour.
+- **Custom Identity** — A distinctive visual language designed for EkoBrowser.
+- **Windows Integration** — Desktop-focused window interactions and behaviour.
+
+### In Development
+- **Unified Command Bar** — Navigate, search, switch tabs, and execute browser commands from one place.
+- **New Tab Experience** — A redesigned starting point for browsing.
+- **Customisation** — More control over the browser's appearance and behaviour.
 
 ## Keyboard Shortcuts
 
@@ -55,16 +59,12 @@ A carefully designed interface, a unified command bar, and practical browsing to
 | `Ctrl + T` | New tab |
 | `Ctrl + W` | Close tab |
 | `Ctrl + Shift + T` | Reopen closed tab |
-| `Ctrl + L` | Focus command bar |
-| `Ctrl + K` | Open command bar |
-| `Ctrl + D` | Add to favourites |
-| `Ctrl + H` | Open history |
 | `Ctrl + R` | Reload |
 | `Ctrl + F` | Find on page |
 | `Ctrl + P` | Print page |
 | `Ctrl + S` | Save page |
 
-*Verify shortcuts against the actual implementation before release.*
+*Verify all shortcuts against the actual implementation before release.*
 
 ## Technology
 
@@ -79,10 +79,9 @@ A carefully designed interface, a unified command bar, and practical browsing to
 
 ## Development
 
-Pipit is developed with a focus on modularity, maintainability, and a lightweight browser foundation.
+EkoBrowser is developed with a focus on modularity, maintainability, and a lightweight browser foundation.
 
 ### Requirements
-
 - Windows 10 or Windows 11
 - Rust toolchain
 - Microsoft Edge WebView2 Runtime
@@ -91,8 +90,8 @@ Pipit is developed with a focus on modularity, maintainability, and a lightweigh
 ### Build
 
 ```bash
-git clone https://github.com/sishlol/pipit.git
-cd pipit
+git clone https://github.com/sishlol/eko.git
+cd eko
 cargo build --release
 ```
 
@@ -105,10 +104,10 @@ cargo run
 ## Roadmap
 
 - [x] Rust and WebView2 foundation
-- [x] Redesigned browser interface
-- [ ] Command Bar
+- [x] Redesigned browser frame
+- [ ] Unified Command Bar
 - [ ] New Tab experience
-- [ ] Sidebar and tab management
+- [ ] Sidebar and tab management polish
 - [ ] Library and Favourites
 - [ ] Read Later
 - [ ] Redesigned Settings
@@ -120,7 +119,7 @@ cargo run
 
 A browser should make the web feel simpler, not more complicated.
 
-Pipit is built around three ideas:
+EkoBrowser is built around three ideas:
 
 - **Simplicity** — Every element should have a purpose.
 - **Performance** — Keep the browser practical and responsive.
@@ -128,7 +127,7 @@ Pipit is built around three ideas:
 
 ## Licence
 
-Pipit is licensed under the **GNU General Public License v3.0**.
+EkoBrowser is licensed under the **GNU General Public License v3.0**.
 
 See the [LICENSE](LICENSE) file for details.
 
@@ -136,10 +135,10 @@ See the [LICENSE](LICENSE) file for details.
 
 <div align="center">
 
-**Pipit**
+**EkoBrowser**
 
-*The web, without the weight.*
+*Welcome to the lighter web.*
 
-[GitHub](https://github.com/sishlol/pipit)
+[GitHub](https://github.com/sishlol/eko)
 
 </div>
