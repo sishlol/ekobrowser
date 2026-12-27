@@ -2,7 +2,7 @@
 
   <img src="assets/ekobrowser.png" width="112" alt="EkoBrowser logo">
 
-  # EkoBrowser
+  # EkoBrowser (In Development)
 
   **Welcome to the lighter web.**
 
