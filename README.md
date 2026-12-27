@@ -7,7 +7,7 @@
   **Welcome to the lighter web.**
 
   A lightweight, open-source browser for Windows.
-  **Note:** EkoBrowser is not released yet and still under development.
+   
 
   [![Rust](https://img.shields.io/badge/built%20with-Rust-orange?style=flat-square&logo=rust)](https://www.rust-lang.org/)
   [![WebView2](https://img.shields.io/badge/engine-WebView2-0078D4?style=flat-square)](https://developer.microsoft.com/en-us/microsoft-edge/webview2/)
@@ -79,7 +79,7 @@ A carefully designed interface and practical browsing tools keep the experience 
 
 ## Development
 
-EkoBrowser is developed with a focus on modularity, maintainability, and a lightweight browser foundation.
+EkoBrowser is still under development and developed with a focus on modularity, maintainability, and a lightweight browser foundation.
 
 ### Requirements
 - Windows 10 or Windows 11
